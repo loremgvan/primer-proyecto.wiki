@@ -1,0 +1,1 @@
+Condenido de la columnda derecha
